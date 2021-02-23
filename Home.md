@@ -2,6 +2,7 @@
 ## Time Tally App Template
 
 | [Solution overview](https://github.com/OfficeDev/microsoft-teams-apps-timetally/wiki/Solution-Overview) | [Deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-timetally/wiki/Deployment-Guide) |
+| ---- | ---- |
 
 Time Tally app enables users to ease timesheet filling. Multiple tasks can be improved so that it is super easy for employees to fill timesheet using mobile device and managers do not have to check with employees on timesheet entry.
 Reminder notifications will also be sent to ensure timesheet compliance. Historical data and utilizations will also be shown for analytics.
