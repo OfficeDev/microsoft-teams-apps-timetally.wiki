@@ -1,8 +1,8 @@
 Time Tally app can be used by users to ease timesheet filling. Multiple tasks can be improved so that it is super easy for employees to fill timesheet using mobile device and managers do not have to check with employees on timesheet entry.
-Reminder notifications will also be sent to ensure timesheet compliance. Historical data and utilizations will also be shown for analytics.  
+Reminder notifications will also be sent to ensure timesheet compliance. Historical data and utilization will also be shown for analysis.  
 
 ### Personas
-- End users – All users in the tenant who fill timesheet.
+- End user – All users in the tenant who fill timesheet.
 - Manager – Manager will be identified from Azure Active Directory and will be responsible to approve/reject timesheet for their reportees.
 
 App will be installed in personal scope for both end-users and managers. Same manifest will be used for both personas.
@@ -38,7 +38,7 @@ Manager dashboard has 2 sections:
 
 ![Manager approval](Images/ManagerApproval.png)
 
-![TimeSheet Request](Images/TimeSheetRequest.png)
+![Timesheet Request](Images/TimeSheetRequest.png)
 
 ### Notifications
 Notifications will be sent to end-users in personal scope in following scenarios:
