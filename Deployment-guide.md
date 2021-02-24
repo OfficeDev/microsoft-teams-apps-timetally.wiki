@@ -5,17 +5,11 @@
 To begin, you will need:  
 
  - An Azure subscription where you can create the following kind of resources:
-
  	- App Service 
-
  	- App Service plan
-
   	- Bot Channels Registration
-
  	- Azure SQL Database
-
  	- Key Vaults
-
  	- Application Insights
 
  - A copy of the Time Tally  app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-apps-timetally)
@@ -40,7 +34,7 @@ Register one Azure AD application in your tenant's directory: for the bot and ta
 
 7. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
-	![App regisrations page overview](Images/MultitenantAppOverview.PNG)
+	![App registrations page overview](Images/MultitenantAppOverview.PNG)
 
 8. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret and select Expires as "Never". Click "Add".
 
@@ -73,14 +67,13 @@ We recommend that you copy these values into a text file, using an application l
 	- We recommend creating a new Resource group.
 
 	- The Resource group location MUST be in a datacenter that supports: Application Insights, Azure SQL Database, Key Vaults. For an up-to-date list, click [here](https://azure.microsoft.com/en-us/global-infrastructure/services/?products=functions,cognitive-services,search,monitor), and select a region where the following services are available:
-
 	- Application Insights
 	- Key Vaults
 	- Azure SQL Database
 
  5. Enter a "Base Resource Name", which the template uses to generate names for the other resources.
 
-	- The app service names `[Base Resource Name]` must be available. For example, if you select `timetally`as the base name, the name `timetally` must be available (not taken); otherwise, the deployment will fail with a Conflict error.
+	- The app service names `[Base Resource Name]` must be available. For example, if you select `timetally` as the base name, the name `timetally` must be available (not taken); otherwise, the deployment will fail with a Conflict error.
 
 	- Remember the base resource name that you selected. We will need it later.
 
@@ -103,8 +96,8 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
  9. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 30 minutes for the deployment to finish.
 
  10. After the deployment is successful, open the deployment details blade and click on "Outputs" option visible in the navigation menu on the left and note down the mentioned values below. We will need them later in the deployment process.
-botId
-appDomain
+ - botId
+ - appDomain
 
 ## Step 3: Set up authentication for the app
 
@@ -128,11 +121,11 @@ appDomain
 
 8. Once the flyout menu close, scroll bottom to section 'Implicit Grant' and select check boxes "Access tokens" and "ID tokens" and click "Save" at the top bar.
 
-	![Access token implict grant permission section](Images/ImplicitGrant.PNG)
+	![Access token implicit grant permission section](Images/ImplicitGrant.png)
 
 9. Under left menu, select **Expose an API** under **Manage**.
 
-	![Expose an API menu section screen](Images/ExposeAnApiMenu.PNG)
+	![Expose an API menu section screen](Images/ExposeAnApiMenu.png)
 
 10. Select the **Set** link to generate the Application ID URI in the form of `api://{BotID}`. Insert your fully qualified domain name (with a forward slash "/" appended to the end) between the double forward slashes and the GUID. The entire ID should have the form of: `api://[baseresourcename].azurefd.net/{botid}`
 
@@ -168,7 +161,7 @@ appDomain
 
 Click on “Add Permissions” to commit your changes.
 
-18. If you are logged in as the Global Administrator, click on the “Grant admin consent for %tenant-name%” button to grant admin consent else, inform your Admin to do the same through the portal or follow the steps provided here to create a link and sent it to your Admin for consent.
+18. If you are logged in as the Global Administrator, click on the “Grant admin consent for %tenant-name%” button to grant admin consent else, inform your admin to do the same through the portal or follow the steps provided here to create a link and send it to your admin for consent.
 
 19. Global Administrator can grant consent using following link: https://login.microsoftonline.com/common/adminconsent?client_id=<%appId%>
 
@@ -193,7 +186,7 @@ Create a Teams app package for end-users to install the app in personal.
 
 3. Change the `<<botId>>` placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
 
-4. Replace `<appbaseurl>` placeholder with the Azure front door URL created i.e.'https://[BaseResourceName].azurefd.net'. For example if you chose timetally then the appbaseurl will be https://timetally.azurefd.net.
+4. Replace `<appbaseurl>` placeholder with the Azure front door URL created i.e.'https://[BaseResourceName].azurefd.net'. For example, if you chose timetally then the appbaseurl will be https://timetally.azurefd.net.
 
 5. In the "validDomains" section, replace the `<<appDomain>>` with your Bot App Service's domain. This will be `[BaseResourceName].azurefd.net`. For example if you chose "timetally" as the base name, change the placeholder to `timetally.azurefd.net`.
 
