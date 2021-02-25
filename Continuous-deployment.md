@@ -5,13 +5,13 @@ Continuous Deployment service in Azure App Services offers the ability to merge 
 
 Please follow below steps to deploy the latest changes to the app service:
 
-- Log in to the Azure Portal for your subscription.
+- Log in to the Azure portal for your subscription.
 
 - Select App Services from left menu blade
 
 ![Azure app service menu blade](Images/Azure-appservice-menu.png)
 
-- Search and select the app service name (search for the base resource name) which is created during the first deployment. For e.g. timetally.azurewebsites.net
+- Search and select the App Service name (search for the base resource name) which is created during the first deployment. For e.g. timetally.azurewebsites.net
 
 - Select Deployment Center under menu blade
 
