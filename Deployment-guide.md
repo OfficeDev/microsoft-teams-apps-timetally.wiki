@@ -194,7 +194,7 @@ Create a Teams app package for end-users to install the app in personal.
 
 6. In the "webApplicationInfo" section, replace the `<<clientId>>` with Client ID of the app created in Step 1. Also replace `api://<<applicationurl>>/<<clientId>>` with following Application URI appended with client id. This will be as follows for example `api://timetally.azurefd.net/19c1102a-fffe-46c4-9a85-016bec13e0ab` where timetally is the base resource URL used under valid domains and tabs and 19c1102a-fffe-46c4-9a85-016bec13e0ab is the client id.
 
-7. Create a ZIP package with the 'en-US.json', `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
+7. Create a ZIP package with the `en-US.json`, `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
 
 - Make sure that the 4 files are the top level of the ZIP package, with no nested folders.
 
@@ -208,7 +208,7 @@ Create a Teams app package for end-users to install the app in personal.
 	
 	- We recommend using [app permission policies](https://docs.microsoft.com/en-us/microsoftteams/teams-app-permission-policies) to restrict access to this app to the members of the experts team.
 
-3. Install the app (the timesheet.zip package) to your team.
+3. Install the app (the timesheet.zip package).
 
 # Troubleshooting
 Please see our [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-apps-timetally/wiki/Troubleshooting) page.
