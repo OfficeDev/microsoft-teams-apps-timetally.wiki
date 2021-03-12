@@ -18,19 +18,9 @@ The app can be used in the following ways:-
 
 ![Manager approval](Images/ManagerApproval.png)
 
-![TimeSheet Request](Images/TimeSheetRequest.png)
+![Timesheet Request](Images/TimeSheetRequest.png)
 
 - End-users can also duplicate any day's effort to other days for ease of filling timesheet.
 - Managers to review timesheets.
 - Managers to view and analyze project utilization with respect to billable and non-billable hours.
 - All users and managers to receive reminder for filling timesheet to achieve timesheet compliance.
-
-- [Solution overview](https://github.com/OfficeDev/microsoft-teams-apps-timetally/wiki/Solution-Overview)
-
-- [Data stores](https://github.com/OfficeDev/microsoft-teams-apps-timetally/wiki/Data-Stores)
-
-- [Cost estimate](https://github.com/OfficeDev/microsoft-teams-apps-timetally/wiki/Cost-Estimates)
-
-- [Deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-timetally/wiki/Deployment-Guide)
-
-- [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-apps-timetally/wiki/Troubleshooting)
