@@ -1,4 +1,4 @@
-Time Tally app enables users to ease timesheet filling. Multiple tasks can be included in a project, and multiple projects assigned to employees, so that it is super easy for them to fill timesheet using mobile device and managers do not have to check with employees on timesheet entry. Historical data and utilization will also be shown for analytics. Managers get to view the project utilization based on resource & approve/reject the entries
+Time Tally app enables users to ease timesheet filling. Multiple tasks can be included in a project, and multiple projects assigned to employees, so that it is super easy for them to fill timesheet using mobile device and managers do not have to check with employees on timesheet entry. Historical data and utilization will also be shown for analytics. Managers get to view the project utilization based on resource & approve/reject the entries. Reminder notifications will also be sent to ensure timesheet compliance. Historical data and utilizations will also be shown for analytics.
 
 ![Solution Overview](Images/ArchitectureDiagram.png)
 
