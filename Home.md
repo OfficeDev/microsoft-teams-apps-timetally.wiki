@@ -4,7 +4,7 @@
 | [Solution overview](https://github.com/OfficeDev/microsoft-teams-apps-timetally/wiki/Solution-Overview) | [Deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-timetally/wiki/Deployment-Guide) |
 | ---- | ---- |
 
-Time Tally app enables users to ease timesheet filling. Multiple tasks can be included in a project, and multiple projects assigned to employees, so that it is super easy for them to fill timesheet using mobile device and managers do not have to check with employees on timesheet entry. Historical data and utilization will also be shown for analytics. Managers get to view the project utilization based on resource & approve/reject the entries. Reminder notifications will also be sent to ensure timesheet compliance. Historical data and utilizations will also be shown for analytics.
+Time Tally app enables users to ease timesheet filling. Multiple tasks can be included in a project, and multiple projects assigned to employees, so that it is super easy for them to fill timesheet using mobile device and managers do not have to check with employees on timesheet entry. Managers get to view the project utilization based on resource & approve/reject the entries. Reminder notifications will also be sent to ensure timesheet compliance. Historical data and utilizations will also be shown for analytics.
 
 The app can be used in the following ways:-
 - Manager to create projects & tasks and add users to project. 
@@ -15,11 +15,14 @@ The app can be used in the following ways:-
 
 - End-users to fill timesheet and submit to manager for approval.
 
+![Fill timesheet](Images/FillTimesheet.PNG)
+
+- Managers to review timesheets.
+
 ![Manager approval](Images/ManagerApproval.png)
 
 ![Timesheet Request](Images/TimeSheetRequest.png)
 
 - End-users can also duplicate any day's effort to other days for ease of filling timesheet.
-- Managers to review timesheets.
 - Managers to view and analyze project utilization with respect to billable and non-billable hours.
 - All users and managers to receive reminder for filling timesheet to achieve timesheet compliance.
