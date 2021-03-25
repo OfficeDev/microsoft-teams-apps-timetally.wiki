@@ -10,14 +10,16 @@ App will be installed in personal scope for both end-users and managers. Same ma
 Projects can be created by managers for their reportees. Manager will have to enter following details for project creation.
 - Project title
 - Client name
-- Billable hours
-- Non-billable hours
+- Billable hours: Number of billable hours per month.  
+- Non-billable hours: Number of non-billable hours per month.
 - Start date
 - End date
 - Tasks: List of tasks for selected project
 - Billable employees: List of billable users for the project. Users can only be picked from AAD direct reportees.
 - Non-billable employees: List of non-billable users for the project. Users can only be picked from AAD direct reportees.
 
+> If user enters 200 billable hours for a project with start date as 15-Mar and end date as 15-May, then 200 billable hours each would be allotted to March, April and May months. Same will be the case for Non-billable hours as well.
+ 
 ![Manager creating project](Images/ManagerCreatingProject.png)
 
 ![Manager adding tasks & users](Images/ManagerAddingTasks&Users.png)
@@ -30,7 +32,7 @@ Projects can be created by managers for their reportees. Manager will have to en
 Manager dashboard has 2 sections:
 - Projects utilization
 	- This view will be used by managers to interpret project health with respect to billable and non-billable hours utilization.
-	- All the projects created by manager can be modified here for updating tasks, team members etc.
+	- All the projects created by manager which are active in current month will be shown here and same can be modified here for updating tasks, team members etc.
 - Review requests
 	- All timesheet requests pending for approval will be shown here.
 	- Manager can use this view to get detail of each request and take necessary action. 
