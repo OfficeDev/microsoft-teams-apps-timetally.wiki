@@ -186,15 +186,11 @@ Create a Teams app package for end-users to install the app in personal.
 
 3. Change the `<<botId>>` placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
 
-4. Replace `<appbaseurl>` placeholder with the Azure front door URL created i.e.'https://[BaseResourceName].azurefd.net'. For example, if you chose timetally then the appbaseurl will be https://timetally.azurefd.net.
+4. Replace the `<<appDomain>>` with your Bot App Service's domain. This will be `[BaseResourceName].azurefd.net`. For example if you chose "timetally" as the base name, change the placeholder to `timetally.azurefd.net`.
 
-5. In the "validDomains" section, replace the `<<appDomain>>` with your Bot App Service's domain. This will be `[BaseResourceName].azurefd.net`. For example if you chose "timetally" as the base name, change the placeholder to `timetally.azurefd.net`.
+5. In the "webApplicationInfo" section, replace the `<<clientId>>` with Client ID of the app created in Step 1. Also replace `api://<<applicationurl>>/<<clientId>>` with following Application URI appended with client id. This will be as follows for example `api://timetally.azurefd.net/19c1102a-fffe-46c4-9a85-016bec13e0ab` where timetally is the base resource URL used under valid domains and tabs and 19c1102a-fffe-46c4-9a85-016bec13e0ab is the client id.
 
-> Note : please make sure to not add https:// in valid domains.
-
-6. In the "webApplicationInfo" section, replace the `<<clientId>>` with Client ID of the app created in Step 1. Also replace `api://<<applicationurl>>/<<clientId>>` with following Application URI appended with client id. This will be as follows for example `api://timetally.azurefd.net/19c1102a-fffe-46c4-9a85-016bec13e0ab` where timetally is the base resource URL used under valid domains and tabs and 19c1102a-fffe-46c4-9a85-016bec13e0ab is the client id.
-
-7. Create a ZIP package with the `en-US.json`, `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
+6. Create a ZIP package with the `en-US.json`, `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
 
 - Make sure that the 4 files are the top level of the ZIP package, with no nested folders.
 
