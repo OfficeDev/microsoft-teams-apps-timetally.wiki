@@ -18,7 +18,7 @@ To begin, you will need:
 
 Register one Azure AD application in your tenant's directory: for the bot and tab app authentication.
 
-1. Log in to the Azure portal from your subscription, and go to the "App registrations" blade [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps).
+1. Log in to the Azure portal from your subscription, and go to the "App registrations" blade [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps). Ensure that you use a tenant where admin approval can be provided at the end of step 3.
 
 2. Click on "New registration", and create an Azure AD application.
 
